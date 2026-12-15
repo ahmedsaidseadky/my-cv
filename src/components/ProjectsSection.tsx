@@ -28,48 +28,48 @@ const projects = [
     title: "Crisis & Disaster Management System",
     client: "Sharkia Governorate",
     period: "January 2022 - March 2022",
-    description: "Comprehensive system for managing crisis and disaster response operations with real-time GIS capabilities.",
+    description: "System for managing crisis and disaster response operations, implemented using M.App Enterprise, PostgreSQL, Leaflet, and Python.",
     technologies: ["M.App Enterprise", "PostgreSQL", "Leaflet", "Python"],
   },
   {
     title: "Mechanization of the Provinces",
     client: "Gharbiya Governorate",
     period: "October 2021 - December 2021",
-    description: "Interactive dashboards for provincial automation with optimized spatial database structures improving query performance by 50%.",
+    description: "Delivered GIS dashboards, a spatial database, and analytics for the mechanization of the provinces.",
     technologies: ["GIS Dashboards", "Spatial Database", "Analytics"],
   },
   {
     title: "Project Monitoring System",
     client: "Military Survey Authority",
     period: "August 2021 - November 2021",
-    description: "Web-based GIS applications for military operations with secure data access and user authentication systems.",
+    description: "Developed a Web GIS system using SQL Server with secure data access.",
     technologies: ["Web GIS", "SQL Server", "Security"],
   },
   {
     title: "Crop Classification Application (CCA)",
     client: "Soils, Water and Environment Research Institute (SWERI)",
-    period: "Project",
-    description: "Full system built on M.App Enterprise and PostgreSQL/PostGIS with role-based apps for project management, crop blocks, spatial layer upload, and crop performance KPI dashboards.",
+    period: "",
+    description: "Full system built on M.App Enterprise and PostgreSQL/PostGIS with role-based apps for project management, crop blocks, spatial layer upload, user administration, crop data viewing, and crop performance KPI dashboards.",
     technologies: ["M.App Enterprise", "PostgreSQL/PostGIS", "KPI Dashboards"],
   },
   {
     title: "Electronic System for State Assets & Property Management",
     client: "Administrative Control Authority",
-    period: "Project",
-    description: "Spatial-dimension workflow (audit, correction, approval), mobile location apps, shapefile handling, and KPI dashboards for contracts, encroachments, debts, and collections.",
+    period: "",
+    description: "Spatial-dimension workflow (audit, correction, approval), mobile location apps, map viewing, shapefile handling, valuation & pricing screens, and KPI dashboards for contracts, encroachments, debts, and collections.",
     technologies: ["M.App Enterprise", "PostgreSQL/PostGIS", "Mobile GIS"],
   },
   {
     title: "RSC Field Survey System",
-    client: "Project",
-    period: "Project",
-    description: "Role-based apps for survey requests, automatic distribution to survey teams, dual survey review, certificate issuance, financial tracking, and complaints handling.",
+    client: "",
+    period: "",
+    description: "Full system on M.App Enterprise and PostgreSQL/PostGIS with role-based apps for survey requests, automatic distribution to survey teams, field survey, dual survey review, certificate issuance, financial tracking, complaints handling, and KPI dashboards.",
     technologies: ["M.App Enterprise", "PostgreSQL/PostGIS", "Field Survey"],
   },
   {
     title: "Field Survey",
     client: "Motobas, Kafr El Sheikh",
-    period: "Field Project",
+    period: "",
     description: "On-site field inventory of agricultural areas, recording land areas and owner details, with data collected and verified for the spatial database.",
     technologies: ["Field Survey", "Data Collection", "Spatial Database"],
   },
@@ -77,7 +77,7 @@ const projects = [
     title: "Spatial Changes System",
     client: "Military Survey Authority",
     period: "February 2020 - March 2021",
-    description: "Comprehensive GIS web and mobile applications with field-to-central database synchronization achieving 99% accuracy.",
+    description: "Developed web and mobile GIS applications with database synchronization for field operations.",
     technologies: ["Mobile GIS", "Database Sync", "Field Operations"],
   },
   {
@@ -120,16 +120,18 @@ const ProjectsSection = () => {
                     <CardTitle className="text-lg mb-1 group-hover:text-primary transition-colors">
                       {project.title}
                     </CardTitle>
-                    <CardDescription className="text-accent font-medium">
-                      {project.client}
-                    </CardDescription>
+                    {project.client && (
+                      <CardDescription className="text-accent font-medium">
+                        {project.client}
+                      </CardDescription>
+                    )}
                   </div>
                   <ExternalLink className="w-4 h-4 text-muted-foreground opacity-0 group-hover:opacity-100 transition-opacity" />
                 </div>
-                <p className="text-xs text-muted-foreground">{project.period}</p>
+                {project.period && <p className="text-xs text-muted-foreground">{project.period}</p>}
               </CardHeader>
               <CardContent>
-                <p className="text-sm text-muted-foreground mb-4 line-clamp-3">
+                <p className="text-sm text-muted-foreground mb-4 line-clamp-5">
                   {project.description}
                 </p>
                 <div className="flex flex-wrap gap-2">

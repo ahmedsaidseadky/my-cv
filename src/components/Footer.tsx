@@ -41,7 +41,7 @@ const Footer = () => {
               LinkedIn
             </a>
             <a 
-              href="https://github.com"
+              href="https://github.com/ahmedsaidseadky"
               target="_blank"
               rel="noopener noreferrer"
               className="flex items-center gap-2 px-4 py-2 rounded-lg glass-card hover:border-primary transition-colors text-sm"

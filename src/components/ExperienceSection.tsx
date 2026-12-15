@@ -6,10 +6,11 @@ const experiences = [
     company: "Edge-Pro Company",
     period: "January 2024 - Present",
     highlights: [
-      "Leading implementation of advanced geospatial solutions for 15+ governmental and private sector clients",
-      "Developing full-stack GIS web applications using Leaflet, PostgreSQL, and Python with 99.9% uptime",
-      "Integrating remote sensing data with GIS platforms for enhanced spatial analysis",
-      "Automating data workflows and spatial ETL processes, reducing processing time by 60%",
+      "Leading the implementation and delivery of geospatial solutions for 15+ governmental and private-sector clients",
+      "Designing and supporting enterprise GIS workflows using M.App Enterprise, spatial databases, web GIS components, and geospatial services",
+      "Developing and integrating GIS web applications using Leaflet, PostgreSQL, SQL, HTML, CSS, JavaScript, and Python where applicable",
+      "Integrating remote sensing data and spatial analysis workflows to support operational and planning requirements",
+      "Automating spatial data processing and ETL activities, contributing to a reported 60% reduction in processing time",
     ],
   },
   {
@@ -17,10 +18,10 @@ const experiences = [
     company: "Edge-Pro Company",
     period: "January 2020 - January 2024",
     highlights: [
-      "Led GIS department and supervised 8+ team members across multiple large-scale projects",
-      "Managed project coordination and stakeholder communication for 20+ concurrent projects",
-      "Delivered customized GIS dashboards, spatial databases, and web/mobile solutions",
-      "Implemented quality assurance processes improving project delivery time by 40%",
+      "Led the GIS team and supervised 8+ team members across multiple concurrent projects",
+      "Coordinated technical delivery, task allocation, stakeholder communication, and quality assurance for 20+ projects",
+      "Supported the delivery of GIS dashboards, spatial databases, web applications, and mobile GIS solutions",
+      "Established and applied quality-control practices to improve consistency and delivery efficiency",
     ],
   },
   {
@@ -28,9 +29,9 @@ const experiences = [
     company: "Edge-Pro Company",
     period: "March 2019 - January 2020",
     highlights: [
-      "Contributed to spatial data analysis and cartographic outputs for multiple projects",
-      "Developed GIS layers and mapping standards",
-      "Performed quality control and data validation for spatial datasets",
+      "Performed spatial data analysis, map production, cartographic preparation, and GIS data processing",
+      "Prepared and maintained GIS layers according to project mapping requirements and standards",
+      "Performed spatial data validation, quality control, and consistency checks",
     ],
   },
   {
@@ -38,8 +39,8 @@ const experiences = [
     company: "Edge-Pro Company",
     period: "March 2018 - October 2018",
     highlights: [
-      "Performed satellite image classification and land use analysis",
-      "Conducted change detection analysis for urban planning applications",
+      "Performed satellite-image classification and land-use analysis",
+      "Conducted remote sensing change-detection analysis for urban planning and spatial assessment tasks",
     ],
   },
 ];

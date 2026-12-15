@@ -39,7 +39,7 @@ const HeroSection = () => {
 
           {/* Summary */}
           <p className="text-muted-foreground max-w-2xl mx-auto mb-10 leading-relaxed animate-fade-in" style={{ animationDelay: "0.3s" }}>
-           8+ years of experience in GIS development, spatial data analysis, remote sensing applications, and database management. Expert in M.App Enterprise architecture, modern web GIS development,
+           8+ years of experience across enterprise GIS implementation, spatial data analysis, remote sensing, web GIS, and spatial database integration. Experienced in M.App Enterprise solutions, Hexagon geospatial technologies,
             and spatial databases including PostgreSQL/PostGIS and SQL Server.
           </p>
 
@@ -77,7 +77,7 @@ const HeroSection = () => {
               className="border-border hover:bg-secondary px-8"
               asChild
             >
-              <a href="https://github.com" target="_blank" rel="noopener noreferrer">
+              <a href="https://github.com/ahmedsaidseadky" target="_blank" rel="noopener noreferrer">
                 <Github className="w-5 h-5 mr-2" />
                 GitHub
               </a>

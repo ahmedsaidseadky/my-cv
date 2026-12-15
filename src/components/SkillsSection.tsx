@@ -36,7 +36,7 @@ const skillCategories = [
     title: "Databases & Tools",
     icon: Database,
     skills: [
-      { name: "PostgreSQL", level: 92 },
+      { name: "PostgreSQL/PostGIS", level: 92 },
       { name: "Microsoft SQL Server", level: 88 },
       { name: "Git", level: 85 },
       { name: "Visual Studio Code", level: 90 },

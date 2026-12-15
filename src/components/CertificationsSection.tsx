@@ -18,14 +18,14 @@ const certifications = [
     date: "",
   },
   {
-    title: "CSS & HTML",
+    title: "HTML & CSS",
     issuer: "Mahara-Tech",
     // icon: "🎨",
     file: "/certificited/Course_Certificate_En (html&css).pdf",
     date: "September 2025",
   },
   {
-    title: "Javascript",
+    title: "JavaScript",
     issuer: "Mahara-Tech",
     // icon: "🟨",
     file: "/certificited/Course_Certificate_En (javascript).pdf",
@@ -94,7 +94,6 @@ const CertificationsSection = () => {
                 onClick={() => setPopupFile(cert.file)}
               >
                 <CardHeader className="pb-2">
-                  <div className="text-4xl mb-2">{cert.icon}</div>
                   <CardTitle className="text-base">{cert.title}</CardTitle>
                 </CardHeader>
                 <CardContent>
