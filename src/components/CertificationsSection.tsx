@@ -116,7 +116,7 @@ const CertificationsSection = () => {
                 <X className="w-5 h-5" />
               </button>
               <iframe
-                src={popupFile}
+                src={encodeURI(`${import.meta.env.BASE_URL}${popupFile.replace(/^\//, "")}`)}
                 className="w-full h-full rounded-lg"
                 title="Certificate PDF"
               />
